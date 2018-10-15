@@ -2,7 +2,7 @@ We are pleased to release **The Trifo Ironsides Dataset** captured with our [Iro
 <img src="https://github.com/TrifoRobotics/IRONSIDES/blob/master/dataset/robot-arm-capture-setup.png" width="50%">
 
 This dataset is published in:  
-* Feng Zheng, Grace Tsai, Zhe Zhang, Shaoshan Liu, Chen-Chi Chu, Hongbing Hu, Trifo-VIO: Robust and Efficient Stereo Visual Inertial Odometry using Points and Lines, International Conference on Intelligent Robots (IROS 2018). [[arxiv preprint](https://arxiv.org/abs/1803.02403)]
+* Feng Zheng, Grace Tsai, Zhe Zhang, Shaoshan Liu, Chen-Chi Chu, Hongbing Hu, Trifo-VIO: Robust and Efficient Stereo Visual Inertial Odometry using Points and Lines, International Conference on Intelligent Robots (IROS 2018). [[arxiv preprint](https://arxiv.org/abs/1803.02403)] [[Demo video](https://www.youtube.com/watch?v=c5wjqG7DQUc)]
 
 ### Downloads
 
