@@ -23,6 +23,8 @@ This dataset is published in:
   * Download link: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz)  
   * Our calibration is defined with a tree structure using JSON file. IMU is the child of root. Left camera is the child of imu. And Right camera is the child of left camera. In each section, it includes id, model, calibration, transform etc. 
 * Groundtruth: 
-  *  Download link: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz)
+  * Format: timestamp tx ty tz qx qy qz qw
+  * We recommend using TUM's benchmark scripts to do evaluation: https://vision.in.tum.de/data/datasets/rgbd-dataset/tools
+  * Download link: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz)
 
 
